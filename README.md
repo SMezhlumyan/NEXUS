@@ -57,7 +57,8 @@ Get Nexus running in under 5 minutes with our streamlined setup process.
 
 ```bash
 # 1️⃣ Clone the repository
-$ cd nexus
+$ git clone https://github.com/SMezhlumyan/NEXUS.git
+$ cd NEXUS
 
 # 2️⃣ Build & configure the real‑time agent (root of RT‑SysAgent)
 $ cd RT-SysAgent
